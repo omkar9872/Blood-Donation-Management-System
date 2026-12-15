@@ -1,0 +1,8 @@
+Project Title: Blood Donation Camp Management System
+
+Technology: Spring Boot, Thymeleaf and MySQL
+
+Description:
+This project helps manage blood donation camps, donors and blood stock records.
+
+Developer: Omkar Vijay Jadhav
