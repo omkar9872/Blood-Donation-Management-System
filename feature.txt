@@ -1,0 +1,6 @@
+New Feature: Blood Donation Camp Management
+
+1. Camp Scheduling and Registration
+2. Donor Eligibility Checking
+3. Blood Stock Tracking
+4. Donation Reports
